@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("tm_admin_theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FF7A2F">
+<link rel="manifest" href="/admin/manifest.json">
+<link rel="apple-touch-icon" href="/admin/assets/app/apple-180.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="TM Admin">
+<meta name="robots" content="noindex, nofollow">
+<title>Store credit - TM Admin</title>
+<link rel="stylesheet" href="../assets/admin.css?v=20261253">
+<style>
+  .rq-card{background:var(--surface);border-radius:12px;padding:14px 18px;box-shadow:var(--shadow);margin-bottom:12px;max-width:1000px;min-width:0}
+  .rq-card h2{margin:0 0 4px;font-size:15px}
+  .rq-help{color:var(--text-2);font-size:12.5px;margin:0 0 8px;line-height:1.55}
+  .rq-form{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+  .rq-form label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--text-2)}
+  .rq-form input{min-width:0}
+  .rq-tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+  .rq-tbl td,.rq-tbl th{text-align:left;padding:7px 6px;border-top:1px solid var(--line-2);vertical-align:top}
+  .rq-tbl th{font-size:12px;color:var(--text-2);border-top:0}
+  .rq-pos{color:#0d7a4d;font-weight:700}.rq-neg{color:#b42318;font-weight:700}
+</style>
+</head>
+<body class="adm pending" data-nav="orders.credit">
+<main class="adm-main">
+  <div class="adm-head"><h1 style="margin:0;flex:1" id="h1">Store credit</h1></div>
+  <div class="adm-flash error" id="err" style="display:none" role="alert"></div>
+  <div class="adm-flash success" id="ok" style="display:none" role="status"></div>
+  <div id="app"><div class="rq-card adm-muted">Loading…</div></div>
+</main>
+<script src="../assets/api.js?v=20261108"></script>
+<script src="../assets/shell.js?v=20261297"></script>
+<script src="../assets/admin.js?v=20261108"></script>
+<script src="../assets/credit.js?v=1"></script>
+</body>
+</html>

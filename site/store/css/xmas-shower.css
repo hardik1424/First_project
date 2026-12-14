@@ -1,0 +1,59 @@
+/* Christmas on the shower gel shop (the "originals" pages): minimal and calm.
+   The aqua / mint / blue becomes snow-white, warm cream, Christmas red, deep green and a little gold.
+   Layout, texts, prices and buttons stay exactly as they are; only colours + a soft snow shower change. */
+html.xsg{--xr:#C8102E;--xg:#0B4536;--xgold:#E8B04A;--xsnow:#FFF8F2;--xblush:#FBE7E4}
+
+/* the theme's colour switches. Every section keeps its own copy of the palette (cobalt blue + orange): all become Christmas red */
+html.xsg *{--tsb-cob:#C8102E!important;--tmd-cob:#C8102E!important;--tmu-cob:#C8102E!important;--off-cob:#C8102E!important;--b-cob:#C8102E!important;--p-cob:#C8102E!important;
+  --tsb-or:#F2B84B!important;--tmd-or:#F2B84B!important;--tmu-or:#F2B84B!important;--off-or:#F2B84B!important;--b-or:#F2B84B!important;--p-or:#F2B84B!important;
+  --tsb-bg:#FFF8F2!important;--tmd-bg:#FFF3EE!important;--p-mint:#FFF8F2!important;--p-panel:#FBE7E4!important;--p-aq:#FBE7E4!important;--b-mint:#FFF8F2!important;--b-panel:#FBE7E4!important;
+  --h-aq:#FBE7E4;--h-mint:#FFF8F2;--h-lav:#F6E0DE;--h-lem:#F7D98A;--h-pk:#FFC9CF;--h-or:#F2B84B;--h-ink:#12332B}
+
+/* section backgrounds that were aqua / mint -> snow cream and blush */
+html.xsg body,html.xsg .section-background,html.xsg .tsb,html.xsg .tmd,html.xsg .tmu,html.xsg .off,html.xsg .tmpb,html.xsg .tmph-gs__panel,html.xsg .tmph-gs__close{background-color:#FFF8F2!important}
+html.xsg .tsb__card,html.xsg .tmpb__card,html.xsg .tmcw-dr,html.xsg .tm-pop__offer,html.xsg .tmu__ph,html.xsg .tm-bs__gel{background:#FBE7E4!important}
+html.xsg .tmd__media,html.xsg .header-original__drawer-icon,html.xsg .tmu__ic,html.xsg .off__ic{background:#FBE7E4!important}
+html.xsg .tm-bs__card{background:linear-gradient(160deg,#FFE9E6 0%,#FBE7E4 55%,#F6D3D3 100%)!important}
+html.xsg .tm-bs__shelfcard{background:linear-gradient(#FFFFFF 0%,#F6D3D3 100%)!important}
+html.xsg .tsb__shelf{background:linear-gradient(#fff,#F6D3D3)!important}
+html.xsg .tmcw-hd,html.xsg .header-original__drawer{background:linear-gradient(#FFF8F2,#FBE7E4)!important}
+html.xsg .header-original__drawer-link.is-active{border-color:#0B4536!important}
+html.xsg .tm-seal-wrap{background:linear-gradient(165deg,#FFF8F2 0%,#FBE7E4 100%)!important}
+/* top banner of the shop: soft snow-pink instead of sky blue */
+html.xsg .header-original{background-image:linear-gradient(#FFFBF7,#F8D9D9)!important}
+html.xsg .header-original__mq,html.xsg .tmcw-strip{background:#0B4536!important}
+html.xsg .tmcw-strip{color:#FFE9B8!important}
+html.xsg .header-original__drawer-icon,html.xsg .header-original__drawer-text,html.xsg .header-original__icon,html.xsg .header-original__drawer-chip,html.xsg .header-original__drawer-close{color:#0B4536!important}
+
+/* the blue highlight words and chips become Christmas red */
+html.xsg .tmd__title,html.xsg .tm-pop__headline{color:#C8102E!important}
+html.xsg .hl{background:#C8102E!important}
+html.xsg :focus-visible{outline-color:#C8102E!important}
+html.xsg .fa-solid{color:#C8102E}
+html.xsg .tmph-gs__input,html.xsg .tmph-gs__close{color:#0B4536!important}
+
+/* footer: deep Christmas green */
+html.xsg .orig-footer{background:#0B4536!important}
+
+/* soft snow shower, behind the popups, never blocks a tap */
+.xsg-snow{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.xsg-snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:.9;
+  box-shadow:0 0 5px rgba(160,190,215,.9);animation:xsgFall linear infinite;will-change:transform}
+@keyframes xsgFall{to{transform:translate3d(var(--dx,20px),108vh,0)}}
+@media (prefers-reduced-motion:reduce){.xsg-snow{display:none}}
+html.xsg .tm-bs__btn{background:#F2B84B!important;color:#0B4536!important;border-color:#0B4536!important}
+html.xsg em.tmph-nv-tag{background:#C8102E!important;color:#fff!important}
+html.xsg .tm-pop__top{background-image:none!important;background:#FBE7E4!important}
+html.xsg .tm-float-wrap{background-image:none!important;background:#0B4536!important}
+html.xsg .tmph-pill-wrap{background:#C8102E!important}
+html.xsg .tsb__shelf{background:#FBE7E4!important}
+html.xsg .ocs__add{background:#F2B84B!important;color:#0B4536!important}
+html.xsg .ocs__h span{background:#C8102E!important;color:#fff!important}
+/* Shower Gel product pages */
+html.xsg .orig-pdp__title{color:#C8102E!important}
+html.xsg .orig-pdp__add-btn{background:#F2B84B!important;color:#0B4536!important}
+html.xsg .tmx-bleed,html.xsg [class^="tm-ib-template"]{background:#FFF8F2!important}
+html.xsg .tmx__ic,html.xsg .tmx__dot,html.xsg .orig-pdp__trust3-icon,html.xsg .orig-pdp__feature-icon{background:#FBE7E4!important}
+/* Shower Gel collection page */
+html.xsg .ocs{background:#FFF8F2!important}
+html.xsg .ocs__wa-cta{border-bottom-color:#C8102E!important}

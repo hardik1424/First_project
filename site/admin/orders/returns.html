@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{if(localStorage.getItem("tm_admin_theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FF7A2F">
+<link rel="manifest" href="/admin/manifest.json">
+<link rel="apple-touch-icon" href="/admin/assets/app/apple-180.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="TM Admin">
+<meta name="robots" content="noindex, nofollow">
+<title>Returns - TM Admin</title>
+<link rel="stylesheet" href="../assets/admin.css?v=20261253">
+<style>
+  .rq-card{background:var(--surface);border-radius:12px;padding:14px 18px;box-shadow:var(--shadow);margin-bottom:12px;max-width:1000px;min-width:0}
+  .rq-card h2{margin:0 0 4px;font-size:15px}
+  .rq-help{color:var(--text-2);font-size:12.5px;margin:0 0 8px;line-height:1.55}
+  .rq-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+  .rq-tab{border:1px solid var(--line-2);background:var(--surface);border-radius:999px;padding:5px 13px;font:inherit;font-size:13px;cursor:pointer;color:var(--text)}
+  .rq-tab.is-on{background:var(--text);color:var(--surface);border-color:var(--text)}
+  .rq-top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .rq-top b{font-size:15px}
+  .rq-sub{font-size:12.5px;color:var(--text-2);margin-top:3px;line-height:1.55}
+  .rq-pill{font-size:12px;border-radius:999px;padding:2px 9px;background:var(--surface-2);color:var(--text-2);font-weight:600;white-space:nowrap}
+  .rq-pill.go{background:color-mix(in srgb,#d3f5e2 var(--tint),var(--surface));color:color-mix(in srgb,#0d5c3d var(--tx),#fff)}
+  .rq-pill.wait{background:color-mix(in srgb,#fff1cc var(--tint),var(--surface));color:color-mix(in srgb,#8a5a00 var(--tx),#fff)}
+  .rq-pill.bad{background:color-mix(in srgb,#fde2e0 var(--tint),var(--surface));color:color-mix(in srgb,#b42318 var(--tx),#fff)}
+  .rq-items{margin:8px 0 0;padding-left:18px;font-size:13.5px;line-height:1.6}
+  .rq-err{margin-top:8px;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,#fde2e0 var(--tint),var(--surface));color:color-mix(in srgb,#b42318 var(--tx),#fff);font-size:13px;line-height:1.5}
+  .rq-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .rq-scans{margin:8px 0 0;padding-left:18px;font-size:12.5px;color:var(--text-2);line-height:1.6}
+  .rq-set{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13.5px}
+  .rq-set input[type=number]{width:70px}
+</style>
+</head>
+<body class="adm pending" data-nav="orders.returns">
+<main class="adm-main">
+  <div class="adm-head"><h1 style="margin:0;flex:1" id="h1">Returns (pickup from customer)</h1></div>
+  <div class="adm-flash error" id="err" style="display:none" role="alert"></div>
+  <div class="adm-flash success" id="ok" style="display:none" role="status"></div>
+  <div id="app"><div class="rq-card adm-muted">Loading…</div></div>
+</main>
+<script src="../assets/api.js?v=20261108"></script>
+<script src="../assets/shell.js?v=20261297"></script>
+<script src="../assets/admin.js?v=20261108"></script>
+<script src="../assets/returns.js?v=5"></script>
+</body>
+</html>
